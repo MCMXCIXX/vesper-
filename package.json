@@ -1,0 +1,19 @@
+{
+  "name": "vesper",
+  "version": "1.0.0",
+  "description": "Vesper — nocturnal one-page portfolio template for independent product & interface designers (HTML + Tailwind v4)",
+  "private": true,
+  "scripts": {
+    "fonts": "node scripts/copy-fonts.js",
+    "dev": "npm run fonts && npx @tailwindcss/cli -i ./src/input.css -o ./assets/css/styles.css --watch",
+    "build": "npm run fonts && npx @tailwindcss/cli -i ./src/input.css -o ./assets/css/styles.css --minify"
+  },
+  "devDependencies": {
+    "@fontsource-variable/hanken-grotesk": "^5.2.8",
+    "@fontsource-variable/syne": "^5.2.7",
+    "@fontsource/space-mono": "^5.2.9",
+    "@tailwindcss/cli": "^4.1.8",
+    "sharp": "^0.35.1",
+    "tailwindcss": "^4.1.8"
+  }
+}

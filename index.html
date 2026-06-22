@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#14110F">
+  <title>Mara Voss — Independent Product &amp; Interface Designer · vesper°</title>
+  <meta name="description" content="Mara Voss is an independent product &amp; interface designer with nine years' experience turning tangled flows into calm, finishable interfaces. Selected work, services, and journal.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mara Voss — Independent Product &amp; Interface Designer">
+  <meta property="og:description" content="I design calm interfaces people actually finish using. Product &amp; interface design, nine years independent.">
+  <meta property="og:image" content="assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mara Voss — vesper°">
+  <meta name="twitter:description" content="I design calm interfaces people actually finish using.">
+  <meta name="twitter:image" content="assets/img/og-image.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/syne-latin-wght-normal.woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.replace("no-js","js");</script>
+</head>
+<body id="top">
+
+  <!-- decorative chrome (aria-hidden, never carries text) -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <a href="#main" class="skip-link btn-primary">Skip to content</a>
+
+  <!-- ═══════════ NAV ═══════════ -->
+  <header class="site-nav" id="site-nav">
+    <div class="container-v flex items-center justify-between" style="height:5rem">
+      <a href="#top" class="wordmark">vesper<span class="deg">°</span></a>
+
+      <nav class="hidden lg:flex items-center gap-9" aria-label="Primary">
+        <a href="#top" class="nav-link" aria-current="page">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#journal" class="nav-link">Journal</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#contact" class="btn-primary hidden sm:inline-flex">let’s work <span class="arrow" aria-hidden="true">→</span></a>
+        <button type="button" id="menu-toggle" class="menu-toggle lg:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- mobile overlay menu -->
+  <nav id="mobile-menu" class="mobile-menu lg:hidden" aria-label="Mobile">
+    <a href="#top"><span class="idx">01</span> Home</a>
+    <a href="#about"><span class="idx">02</span> About</a>
+    <a href="#services"><span class="idx">04</span> Services</a>
+    <a href="#work"><span class="idx">06</span> Work</a>
+    <a href="#journal"><span class="idx">08</span> Journal</a>
+    <a href="#contact"><span class="idx">09</span> Contact</a>
+  </nav>
+
+  <main id="main">
+
+    <!-- ═══════════ §1 HERO ═══════════ -->
+    <section id="hero" class="section" style="padding-top:8rem" aria-labelledby="hero-heading">
+      <div class="lamp-glow" aria-hidden="true"></div>
+      <div class="container-v above-glow">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+
+          <div class="lg:col-span-7" data-reveal>
+            <p class="kicker mb-6">01 — independent designer</p>
+            <h1 id="hero-heading" class="display-xl mb-6" style="max-width:16ch">
+              Hi, I’m Mara — I design <span class="text-amber">calm</span> interfaces people actually finish using.
+            </h1>
+            <p class="text-muted measure mb-9" style="font-size:var(--text-body-lg);line-height:1.55">
+              Product &amp; interface designer, nine years independent. I turn tangled
+              flows into things that feel obvious — shipped, not slideware.
+            </p>
+            <div class="flex flex-wrap items-center gap-4">
+              <a href="#contact" class="btn-primary">let’s work <span class="arrow" aria-hidden="true">→</span></a>
+              <a href="#work" class="btn-ghost">see the work</a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="relative" style="max-width:380px;margin-inline:auto">
+              <div class="portrait-frame" style="aspect-ratio:4/5">
+                <img src="assets/img/hero-portrait.jpg" width="768" height="1152"
+                     alt="Mara Voss, independent product and interface designer, lit by a warm desk lamp"
+                     loading="eager" fetchpriority="high" decoding="async">
+              </div>
+              <!-- one floating ornament, believable metric -->
+              <div class="stat-badge absolute" style="left:-1rem;bottom:1.5rem">
+                <div class="num"><span data-count-to="40">40</span>+</div>
+                <div class="unit">products shipped</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="flex justify-center mt-14">
+          <a href="#about" class="scroll-cue" aria-label="Scroll to about">
+            <span>scroll</span><span class="line" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ §2 ABOUT ═══════════ -->
+    <section id="about" class="section" style="background:var(--color-bg-alt)" aria-labelledby="about-heading">
+      <div class="container-v">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <div class="lg:col-span-5" data-reveal>
+            <div class="relative" style="max-width:340px">
+              <div class="portrait-frame" style="aspect-ratio:5/6">
+                <img src="assets/img/about-portrait.jpg" width="768" height="1152"
+                     alt="Mara Voss sketching in a notebook at her desk at dusk" loading="lazy" decoding="async">
+              </div>
+              <div class="coral-badge absolute" style="right:-0.75rem;top:-0.75rem">
+                <span class="big">9 yrs</span>
+                <span class="small">independent</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 lg:col-start-7" data-reveal>
+            <p class="section-index mb-5">02 — about</p>
+            <!-- CONTENT: edit copy here -->
+            <p class="eyebrow mb-4" style="color:var(--color-accent-3)">Featured — Studio Index, 2025</p>
+            <h2 id="about-heading" class="display-l mb-6">
+              I make software feel quieter — and easier to finish.
+            </h2>
+            <p class="text-muted measure mb-5">
+              I’m Mara, a self-taught designer who learned the craft shipping real products
+              for small teams. For nine years I’ve worked independently — close to the people
+              who use the thing, far from the slide decks that describe it.
+            </p>
+            <p class="text-muted measure mb-8">
+              I care about the boring parts: the empty state, the error copy, the second tap.
+              That’s usually where calm hides. I design and build, so what I hand off actually runs.
+            </p>
+            <a href="#contact" class="link-quiet">more about working together →</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ §3 TRUSTED ═══════════ -->
+    <section id="trusted" class="section" style="padding-block:clamp(48px,7vh,80px)" aria-labelledby="trusted-heading">
+      <div class="container-v">
+        <p id="trusted-heading" class="section-index mb-7">03 — selected clients</p>
+        <ul class="flex flex-wrap items-center gap-x-10 gap-y-6 justify-between" data-reveal>
+          <li><span class="logo-wordmark">Northbeam</span></li>
+          <li><span class="logo-wordmark">Atelier 9</span></li>
+          <li><span class="logo-wordmark">Cobalt</span></li>
+          <li><span class="logo-wordmark">Foldwork</span></li>
+          <li><span class="logo-wordmark">Mira&nbsp;Health</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ═══════════ §4 SERVICES ═══════════ -->
+    <section id="services" class="section" aria-labelledby="services-heading">
+      <div class="container-v">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12">
+
+          <div class="lg:col-span-5" data-reveal>
+            <p class="section-index mb-5">04 — services</p>
+            <h2 id="services-heading" class="display-l mb-6">What I take on.</h2>
+            <p class="text-muted measure mb-8">
+              Four ways I help — from a single tricky screen to a whole product
+              and the system that keeps it consistent after I’m gone.
+            </p>
+            <a href="#work" class="stamp" aria-label="See selected work">
+              <svg viewBox="0 0 132 132" aria-hidden="true">
+                <defs><path id="circlePath" d="M66,66 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs>
+                <text><textPath href="#circlePath" startOffset="0">see my work · contact me · see my work · </textPath></text>
+              </svg>
+              <span class="hub" aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="lg:col-span-6 lg:col-start-7" data-reveal>
+            <details class="accordion-item" open>
+              <summary>Visual &amp; Interface Design <span class="acc-sign" aria-hidden="true"></span></summary>
+              <div class="accordion-body">
+                <p class="measure">The core craft: clear hierarchy, honest type, interfaces that explain themselves.</p>
+                <ul class="svc-list">
+                  <li>Interface design</li><li>Web design &amp; build</li><li>Design systems</li><li>Brand-to-product</li>
+                </ul>
+              </div>
+            </details>
+            <details class="accordion-item">
+              <summary>Product Strategy <span class="acc-sign" aria-hidden="true"></span></summary>
+              <div class="accordion-body"><p class="measure">Deciding what to build and what to cut, so the roadmap stays small enough to finish.</p></div>
+            </details>
+            <details class="accordion-item">
+              <summary>Prototyping &amp; Motion <span class="acc-sign" aria-hidden="true"></span></summary>
+              <div class="accordion-body"><p class="measure">Clickable, real-feeling prototypes — and restrained motion that guides instead of decorates.</p></div>
+            </details>
+            <details class="accordion-item">
+              <summary>Design Audits <span class="acc-sign" aria-hidden="true"></span></summary>
+              <div class="accordion-body"><p class="measure">A clear-eyed pass over an existing product: what’s confusing, what’s costing conversions, what to fix first.</p></div>
+            </details>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ §5 MARQUEE + TOOLKIT ═══════════ -->
+    <section id="skills" class="section" style="padding-top:0;background:var(--color-bg-alt)" aria-labelledby="skills-heading">
+      <div class="marquee bleed-full mb-16" aria-hidden="true">
+        <div class="marquee__track">
+          <span class="marquee__item">calm interfaces</span><span class="marquee__dot">✳</span>
+          <span class="marquee__item is-fill">shipped — not slideware</span><span class="marquee__dot">✳</span>
+          <span class="marquee__item">nine years independent</span><span class="marquee__dot">✳</span>
+          <span class="marquee__item">systems that survive a redesign</span><span class="marquee__dot">✳</span>
+          <span class="marquee__item">calm interfaces</span><span class="marquee__dot">✳</span>
+          <span class="marquee__item is-fill">shipped — not slideware</span><span class="marquee__dot">✳</span>
+          <span class="marquee__item">nine years independent</span><span class="marquee__dot">✳</span>
+          <span class="marquee__item">systems that survive a redesign</span><span class="marquee__dot">✳</span>
+        </div>
+      </div>
+
+      <div class="container-v">
+        <div class="max-w-2xl mb-12" data-reveal>
+          <p class="section-index mb-5">05 — how I work</p>
+          <h2 id="skills-heading" class="display-l mb-5">The toolkit, by discipline.</h2>
+          <p class="text-muted measure">
+            No percentage bars — nine years in, the tools are just the tools. What matters
+            is the judgement about when to reach for which. Here’s the kit, grouped the way I think about it.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-x-12 gap-y-10" data-reveal>
+          <div class="tool-group">
+            <h3>Design</h3>
+            <p class="measure">Where most hours go — structure, type, and the quiet details.</p>
+            <ul class="tool-list">
+              <li><span class="gd" aria-hidden="true">·</span>Figma</li><li><span class="gd" aria-hidden="true">·</span>Framer</li>
+              <li><span class="gd" aria-hidden="true">·</span>Sketch</li><li><span class="gd" aria-hidden="true">·</span>Photoshop</li>
+            </ul>
+          </div>
+          <div class="tool-group">
+            <h3>Build</h3>
+            <p class="measure">I ship front-ends, so handoff isn’t a guess.</p>
+            <ul class="tool-list">
+              <li><span class="gd" aria-hidden="true">·</span>HTML &amp; CSS</li><li><span class="gd" aria-hidden="true">·</span>JavaScript</li>
+              <li><span class="gd" aria-hidden="true">·</span>Tailwind</li><li><span class="gd" aria-hidden="true">·</span>Webflow</li>
+            </ul>
+          </div>
+          <div class="tool-group">
+            <h3>Systems</h3>
+            <p class="measure">Tokens and components so a product stays consistent without me.</p>
+            <ul class="tool-list">
+              <li><span class="gd" aria-hidden="true">·</span>Design tokens</li><li><span class="gd" aria-hidden="true">·</span>Storybook</li>
+              <li><span class="gd" aria-hidden="true">·</span>Component libraries</li>
+            </ul>
+          </div>
+          <div class="tool-group">
+            <h3>Research</h3>
+            <p class="measure">Enough to be sure I’m solving the real problem — no more.</p>
+            <ul class="tool-list">
+              <li><span class="gd" aria-hidden="true">·</span>Usability testing</li><li><span class="gd" aria-hidden="true">·</span>Interviews</li>
+              <li><span class="gd" aria-hidden="true">·</span>Analytics</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ §6 WORK ═══════════ -->
+    <section id="work" class="section" aria-labelledby="work-heading">
+      <div class="container-v">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10" data-reveal>
+          <div>
+            <p class="section-index mb-5">06 — work</p>
+            <h2 id="work-heading" class="display-l">Selected work.</h2>
+          </div>
+          <div class="flex flex-wrap gap-x-5 gap-y-2" role="group" aria-label="Filter work by category">
+            <button type="button" class="filter-tab" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-tab" data-filter="product" aria-pressed="false">Product</button>
+            <button type="button" class="filter-tab" data-filter="web" aria-pressed="false">Web</button>
+            <button type="button" class="filter-tab" data-filter="brand" aria-pressed="false">Brand</button>
+            <button type="button" class="filter-tab" data-filter="mobile" aria-pressed="false">Mobile</button>
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-6" id="work-grid" data-reveal>
+
+          <!-- Rivet — mobile -->
+          <article class="project-card" data-cat="mobile product">
+            <div class="project-stage">
+              <div class="device-phone" aria-hidden="true">
+                <div class="device-bar"><span class="device-dot"></span><span class="ui-bar" style="width:36px"></span></div>
+                <div class="ui">
+                  <div class="ui-row" style="justify-content:space-between"><span class="ui-bar" style="width:64px;height:10px"></span><span class="ui-bar" style="width:18px;height:10px"></span></div>
+                  <div class="ui-card">
+                    <span class="ui-bar ui-amber" style="width:70%;height:10px"></span>
+                    <span class="ui-bar" style="width:50%"></span>
+                    <div class="ui-row" style="margin-top:2px"><span class="ui-pill-amber" style="width:78px">Book now</span></div>
+                  </div>
+                  <div class="ui-row" style="gap:8px"><span class="ui-chip" style="flex:1"></span><span class="ui-chip" style="flex:1"></span></div>
+                  <span class="ui-bar" style="width:82%"></span>
+                  <span class="ui-bar" style="width:64%"></span>
+                </div>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div><p class="cat">Mobile · Product</p><h3>Rivet — rental car app</h3></div>
+              <span class="corner-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+
+          <!-- Foldwork — web -->
+          <article class="project-card" data-cat="web product">
+            <div class="project-stage">
+              <div class="device-browser" aria-hidden="true">
+                <div class="device-bar"><span class="device-dot"></span><span class="device-dot"></span><span class="device-dot"></span><span class="device-url"></span></div>
+                <div class="ui">
+                  <div class="ui-row" style="justify-content:space-between"><span class="ui-bar" style="width:54px;height:9px"></span><div class="ui-row" style="gap:6px"><span class="ui-bar" style="width:22px"></span><span class="ui-bar" style="width:22px"></span><span class="ui-bar ui-amber" style="width:30px"></span></div></div>
+                  <div class="ui-row" style="gap:8px">
+                    <div class="ui-card" style="flex:1"><span class="ui-bar" style="width:90%;height:26px;border-radius:6px"></span><span class="ui-bar" style="width:60%"></span><span class="ui-bar ui-amber" style="width:34px;height:9px"></span></div>
+                    <div class="ui-card" style="flex:1"><span class="ui-bar" style="width:90%;height:26px;border-radius:6px"></span><span class="ui-bar" style="width:60%"></span><span class="ui-bar ui-amber" style="width:34px;height:9px"></span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div><p class="cat">Web · E-commerce</p><h3>Foldwork — store UI</h3></div>
+              <span class="corner-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+
+          <!-- Mira — product/web dashboard -->
+          <article class="project-card" data-cat="product web">
+            <div class="project-stage">
+              <div class="device-browser" aria-hidden="true">
+                <div class="device-bar"><span class="device-dot"></span><span class="device-dot"></span><span class="device-dot"></span><span class="device-url"></span></div>
+                <div class="ui" style="grid-template-columns:46px 1fr;align-items:start">
+                  <div style="display:grid;gap:8px"><span class="ui-bar ui-amber" style="height:8px"></span><span class="ui-bar" style="height:8px"></span><span class="ui-bar" style="height:8px"></span><span class="ui-bar" style="height:8px"></span></div>
+                  <div style="display:grid;gap:8px">
+                    <div class="ui-row" style="gap:8px"><span class="ui-bar" style="width:40px;height:24px;border-radius:6px"></span><span class="ui-bar" style="width:40px;height:24px;border-radius:6px"></span><span class="ui-bar ui-amber" style="width:40px;height:24px;border-radius:6px"></span></div>
+                    <div class="ui-card"><div class="chart"><span style="height:40%"></span><span style="height:65%"></span><span style="height:48%"></span><span class="hot" style="height:90%"></span><span style="height:58%"></span><span style="height:72%"></span></div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div><p class="cat">Product · Dashboard</p><h3>Mira — patient dashboard</h3></div>
+              <span class="corner-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+
+          <!-- Cobalt — brand/design system -->
+          <article class="project-card" data-cat="brand web">
+            <div class="project-stage">
+              <div class="device-browser" aria-hidden="true">
+                <div class="device-bar"><span class="device-dot"></span><span class="device-dot"></span><span class="device-dot"></span><span class="device-url"></span></div>
+                <div class="ui">
+                  <span class="ui-bar" style="width:50%;height:12px"></span>
+                  <div class="swatchset">
+                    <i style="background:#F2A93B"></i><i style="background:#8E7CF0"></i><i style="background:#F07A5A"></i><i style="background:#F4EDE4"></i>
+                    <i style="background:#221D19"></i><i style="background:#3A322C"></i><i style="background:#B6A99B"></i><i style="background:#14110F"></i>
+                  </div>
+                  <div class="ui-row" style="gap:8px;margin-top:2px"><span class="ui-pill-amber" style="width:54px">Button</span><span class="ui-chip" style="width:54px"></span></div>
+                  <span class="ui-bar" style="width:70%"></span>
+                </div>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div><p class="cat">Brand · Design system</p><h3>Cobalt — design system</h3></div>
+              <span class="corner-arrow" aria-hidden="true">↗</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ §7 TESTIMONIALS ═══════════ -->
+    <section id="words" class="section" style="background:var(--color-bg-alt)" aria-labelledby="words-heading">
+      <div class="container-v">
+        <div class="mb-10" data-reveal>
+          <p class="section-index mb-5">07 — words</p>
+          <h2 id="words-heading" class="display-l">What it’s like to work with me.</h2>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6" data-reveal>
+
+          <figure class="testimonial-card">
+            <span class="quote-mark" aria-hidden="true">”</span>
+            <blockquote>Mara cut our onboarding from seven steps to three. Sign-ups went up 18% the month after we shipped it.</blockquote>
+            <figcaption class="who">
+              <span class="avatar" data-initials="DR"><img src="assets/img/avatars/avatar-01.jpg" width="480" height="480" alt="Daniel Reyes" loading="lazy" decoding="async"></span>
+              <span><span class="name">Daniel Reyes</span><br><span class="role">Founder · Northbeam</span></span>
+            </figcaption>
+          </figure>
+
+          <figure class="testimonial-card">
+            <span class="quote-mark" aria-hidden="true">”</span>
+            <blockquote>She designs and builds, so nothing got lost in handoff. Our team finally has a system we can keep tidy ourselves.</blockquote>
+            <figcaption class="who">
+              <span class="avatar" data-initials="LK"><img src="assets/img/avatars/avatar-02.jpg" width="480" height="480" alt="Lena Kovač" loading="lazy" decoding="async"></span>
+              <span><span class="name">Lena Kovač</span><br><span class="role">Product Lead · Mira Health</span></span>
+            </figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ §8 JOURNAL ═══════════ -->
+    <section id="journal" class="section" aria-labelledby="journal-heading">
+      <div class="container-v">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10" data-reveal>
+          <div>
+            <p class="section-index mb-5">08 — journal</p>
+            <h2 id="journal-heading" class="display-l">From the desk.</h2>
+          </div>
+          <a href="#contact" class="link-quiet">all notes →</a>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6" data-reveal>
+          <a href="#journal" class="article-card">
+            <div class="article-thumb">
+              <img src="assets/img/journal-01.jpg" width="886" height="665" alt="Warm amber light blurred over a dark desk" loading="lazy" decoding="async">
+            </div>
+            <p class="article-meta">Mar 2026 · Process</p>
+            <h3>Why I delete half my first draft</h3>
+          </a>
+          <a href="#journal" class="article-card">
+            <div class="article-thumb">
+              <img src="assets/img/journal-02.jpg" width="886" height="665" alt="Soft violet and amber reflections on a dark surface" loading="lazy" decoding="async">
+            </div>
+            <p class="article-meta">Feb 2026 · Systems</p>
+            <h3>Design systems that survive a redesign</h3>
+          </a>
+          <a href="#journal" class="article-card">
+            <div class="article-thumb">
+              <img src="assets/img/journal-03.jpg" width="886" height="665" alt="A single warm light streak across a dark background" loading="lazy" decoding="async">
+            </div>
+            <p class="article-meta">Jan 2026 · Craft</p>
+            <h3>The three-step onboarding rule</h3>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ §9 CONTACT ═══════════ -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container-v">
+        <div class="contact-block">
+          <div class="lamp-glow" aria-hidden="true"></div>
+          <div class="above-glow" style="padding:clamp(2.5rem,6vw,5rem)">
+            <p class="section-index mb-6">09 — contact</p>
+            <h2 id="contact-heading" class="display-xl mb-10" style="max-width:14ch">
+              Have a project in mind? Let’s make it <span class="text-amber">calm</span>.
+            </h2>
+            <div class="grid sm:grid-cols-2 gap-8 mb-10 items-end">
+              <div>
+                <p class="eyebrow mb-3">Email</p>
+                <a href="mailto:hello@vesper.studio" class="contact-link" style="font-size:clamp(1.15rem,2.4vw,1.5rem)">hello@vesper.studio</a>
+              </div>
+              <div>
+                <p class="eyebrow mb-3">Phone</p>
+                <a href="tel:+14155550148" class="contact-link" style="font-size:clamp(1.15rem,2.4vw,1.5rem)">+1&nbsp;(415)&nbsp;555&#8209;0148</a>
+              </div>
+            </div>
+            <a href="mailto:hello@vesper.studio" class="btn-primary">start a project <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="section" style="padding-block:clamp(64px,8vh,112px)">
+    <div class="container-v">
+      <div class="bleed-full" style="overflow:clip"><div class="container-v"><p class="footer-wordmark" aria-hidden="true">vesper<span class="deg">°</span></p></div></div>
+
+      <div class="grid md:grid-cols-12 gap-10 mt-12 pt-12" style="border-top:1px solid var(--color-line)">
+        <div class="md:col-span-5">
+          <p class="text-muted measure" style="max-width:42ch">
+            Mara Voss — independent product &amp; interface designer.
+            I design calm interfaces people actually finish using.
+          </p>
+        </div>
+        <nav class="md:col-span-2 footer-col" aria-label="Footer menu">
+          <h3>Menu</h3>
+          <ul class="flex flex-col gap-2">
+            <li><a href="#about">About</a></li><li><a href="#services">Services</a></li>
+            <li><a href="#work">Work</a></li><li><a href="#journal">Journal</a></li>
+          </ul>
+        </nav>
+        <nav class="md:col-span-2 footer-col" aria-label="Social links">
+          <h3>Social</h3>
+          <ul class="flex flex-col gap-2">
+            <li><a href="#contact">Dribbble</a></li><li><a href="#contact">LinkedIn</a></li>
+            <li><a href="#contact">Read.cv</a></li><li><a href="#contact">Instagram</a></li>
+          </ul>
+        </nav>
+        <div class="md:col-span-3 footer-col">
+          <h3>Elsewhere</h3>
+          <ul class="flex flex-col gap-2">
+            <li><a href="mailto:hello@vesper.studio">hello@vesper.studio</a></li>
+            <li><a href="tel:+14155550148">+1&nbsp;(415)&nbsp;555&#8209;0148</a></li>
+            <li><a href="#top">Back to top ↑</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row justify-between gap-3 mt-12 pt-6" style="border-top:1px solid var(--color-line)">
+        <p class="eyebrow">© 2026 Mara Voss — vesper°</p>
+        <p class="eyebrow">Designed in the dark · Built for calm</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

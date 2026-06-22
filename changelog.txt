@@ -1,0 +1,15 @@
+VESPER — Changelog
+==================
+
+v1.0.0  (2026-06-21)
+--------------------
+- Initial release.
+- One-page portfolio template for independent product & interface designers.
+- 11 sections: nav, hero, about, trusted-by, services, toolkit/marquee, work,
+  testimonials, journal, contact, footer.
+- Tailwind CSS v4 (CSS-first @theme tokens), self-hosted woff2 fonts
+  (Syne, Hanken Grotesk, Space Mono).
+- Signature "desk-lamp" amber glow (cursor-reactive, graceful no-JS fallback).
+- Vanilla JS: mobile menu, work filter, single-open accordion, scroll reveals,
+  count-up, lamp-glow tracking. Fully keyboard accessible, prefers-reduced-motion aware.
+- WCAG AA contrast throughout; dark theme only.

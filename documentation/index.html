@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vesper — Documentation</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #14110F; color: #F4EDE4;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.65; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
+    h1 { font-size: 2.2rem; letter-spacing: -0.02em; margin: 0 0 .25rem; }
+    h2 { font-size: 1.35rem; margin: 2.5rem 0 .75rem; padding-top: 1.5rem; border-top: 1px solid #3A322C; }
+    h3 { font-size: 1.05rem; margin: 1.5rem 0 .35rem; }
+    p, li { color: #D8CDBF; }
+    a { color: #F2A93B; }
+    code, pre { font-family: ui-monospace, "Cascadia Mono", monospace; }
+    code { background: #221D19; border: 1px solid #3A322C; padding: .1rem .4rem; border-radius: 6px; font-size: .9em; }
+    pre { background: #1B1714; border: 1px solid #3A322C; padding: 1rem 1.1rem; border-radius: 10px; overflow: auto; }
+    pre code { background: none; border: 0; padding: 0; }
+    .tag { display: inline-block; font-family: ui-monospace, monospace; font-size: .7rem;
+      letter-spacing: .12em; text-transform: uppercase; color: #B6A99B; }
+    .lead { color: #B6A99B; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p class="tag">vesper° · documentation</p>
+    <h1>Vesper</h1>
+    <p class="lead">A one-page portfolio template for independent product &amp; interface designers.
+      HTML + Tailwind CSS v4 + vanilla JavaScript. No framework. No build step required to publish.</p>
+
+    <h2>1. Quick start</h2>
+    <p>Everything is pre-compiled. Just open <code>index.html</code>, or upload the whole
+      folder to any static host (Netlify, Vercel, GitHub Pages, your own server). All CSS,
+      fonts, JavaScript and images are self-hosted under <code>assets/</code> — nothing loads from a CDN.</p>
+
+    <h2>2. Folder structure</h2>
+    <pre><code>index.html              the page (all 11 sections)
+assets/css/styles.css   compiled + minified Tailwind (ships)
+assets/js/main.js       interactions, &lt; 5KB
+assets/fonts/           self-hosted woff2 (Syne, Hanken Grotesk, Space Mono)
+assets/img/             demo images + favicon (replace these)
+src/input.css           Tailwind source — edit to re-theme
+scripts/copy-fonts.js   copies fonts into assets/fonts/</code></pre>
+
+    <h2>3. Re-theme in one place</h2>
+    <p>The whole colour and type system lives in the <code>@theme { … }</code> block at the top of
+      <code>src/input.css</code>. Change <code>--color-accent</code> (the amber) and every button,
+      link, focus ring and the signature lamp-glow follow. Then recompile:</p>
+    <pre><code>npm install
+npm run build     # copies fonts + compiles styles.css
+npm run dev       # watch mode while editing</code></pre>
+    <h3>Colour rules (keep it premium)</h3>
+    <ul>
+      <li><strong>Amber</strong> is the only action colour — CTAs only, three times (nav, hero, contact).</li>
+      <li><strong>Violet</strong> is decorative/structural; <strong>coral</strong> is a rare spark (max ~3 per page).</li>
+      <li>Text on amber/coral fills is always the dark ink colour — light text on them fails contrast.</li>
+      <li>The base is warm charcoal <code>#14110F</code> — not pure black, not blue-black.</li>
+    </ul>
+
+    <h2>4. Replace the content</h2>
+    <p>The persona name, copy, projects, testimonials and contact details are plain text in
+      <code>index.html</code> — look for the section comments and the <code>CONTENT:</code> marker.
+      All demo names, metrics, the award line and testimonials are <strong>fictional placeholder
+      content</strong>; replace them with your own before publishing.</p>
+    <p>To swap an image, drop your file into <code>assets/img/</code> keeping the same filename
+      (or update the <code>src</code> in <code>index.html</code>). Keep each image reasonably small
+      (≤ ~300&nbsp;KB) for fast loading, and update the <code>alt</code> text.</p>
+
+    <h2>5. Accessibility &amp; performance</h2>
+    <ul>
+      <li>WCAG AA colour contrast throughout; full keyboard navigation.</li>
+      <li>Respects <code>prefers-reduced-motion</code> (disables the marquee, lamp tracking and reveals).</li>
+      <li>Self-hosted fonts, lazy-loaded images, near-zero layout shift.</li>
+    </ul>
+
+    <h2>6. Credits &amp; license</h2>
+    <p>See <code>licenses.txt</code> for the template license and the OFL font credits.
+      Fonts: Syne, Hanken Grotesk and Space Mono (all SIL Open Font License 1.1).</p>
+
+    <p class="lead" style="margin-top:2.5rem">Thanks for choosing Vesper. Keep it calm.</p>
+  </main>
+</body>
+</html>

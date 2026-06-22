@@ -1,0 +1,34 @@
+VESPER — Licenses & Credits
+===========================
+
+TEMPLATE LICENSE
+----------------
+This template (HTML, CSS, JavaScript and design) is licensed to the purchaser
+for use on a single end product (one website / one client project), per the
+marketplace license you bought it under. You may customize it freely. You may
+not resell or redistribute the template files themselves as a template, theme,
+or starter kit.
+
+FONTS (all SIL Open Font License 1.1 — free for commercial use)
+---------------------------------------------------------------
+- Syne            — © Bonjour Monde. OFL-1.1. https://github.com/bonjourmonde/syne
+- Hanken Grotesk  — © Alfredo Marco Pradil. OFL-1.1. https://github.com/marcologous/hanken-grotesk
+- Space Mono      — © Google (Colophon Foundry). OFL-1.1. https://fonts.google.com/specimen/Space+Mono
+Font files are self-hosted (assets/fonts/) as a latin-subset woff2.
+
+IMAGES
+------
+The demo photographs and abstract textures in assets/img/ are placeholder
+imagery included for demonstration only. Replace them with your own licensed
+photography before publishing. The "client" names, projects, testimonials,
+metrics and award line are fictional demo content — replace with your own.
+
+ICONS / GRAPHICS
+----------------
+All icons, the device mockups, the favicon and the lamp-glow/grain effects are
+original CSS/SVG created for this template — no third-party icon license required.
+
+BUILD TOOLING (dev-only, not shipped to your site visitors)
+-----------------------------------------------------------
+- Tailwind CSS v4 — MIT License.
+- @fontsource font packages — MIT (packaging); fonts themselves OFL-1.1 as above.
